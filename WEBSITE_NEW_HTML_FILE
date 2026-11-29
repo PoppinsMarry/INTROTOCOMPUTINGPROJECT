@@ -3,12 +3,10 @@
       <head>
           <meta charset="UTF-8">
           <meta name="viewport" content="width=device-width, initial-scale=1.0">
-          <link rel='stylesheet' href='borders.css'>
-          <title>Document</title>
+          <link rel="stylesheet" href="style.css">
+          <title>The Boys | Sites</title>
       </head>
 
-      <!-- design -->
-      <body style="background-color: hsla(198, 95%, 25%, 0.829);"></body>
       <body>
     
 
@@ -17,8 +15,8 @@
           
           <!-- HEADERS -->
   <div class="top_border">
-      <p class = "The_boys"> The Boys </p>
-    <h1 class="HEADER">  SITES  </h1>
+      <p class="The_boys">THE BOYS</p>
+    <h1 class="HEADER">SITES</h1>
 
   </div>
 
@@ -154,7 +152,7 @@
 
 
 
-  // FUNCTIONS / MAKES IT WRK
+  
 
   const $ = id => document.getElementById(id);
 
